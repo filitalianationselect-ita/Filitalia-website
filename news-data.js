@@ -1,5 +1,32 @@
 const newsData = [
   {
+    "id": "manila-asian-market-south-italy-u17-2026",
+    "title": {
+      "it": "Catania conquista il titolo U17 al Manila Asian Market South Italy",
+      "en": "Catania claims the U17 title at Manila Asian Market South Italy",
+      "ph": "Catania, nagkampeon sa U17 Manila Asian Market South Italy"
+    },
+    "date": {
+      "it": "8 dicembre 2026",
+      "en": "December 8, 2026",
+      "ph": "Disyembre 8, 2026"
+    },
+    "sortDate": "2026-12-08",
+    "publishDate": "2026-12-08",
+    "expireDate": "2027-12-31",
+    "image": "images/manila-asian-market-south-italy-u17-2026/champions.jpg",
+    "excerpt": {
+      "it": "Quattro squadre, un torneo gratuito e una giornata dedicata al futuro del basket filippino in Italia.",
+      "en": "Four teams, a free tournament and a day dedicated to the future of Filipino basketball in Italy.",
+      "ph": "Apat na koponan, isang libreng torneo at isang araw na nakalaan sa kinabukasan ng basketball ng mga Pilipino sa Italya."
+    },
+    "description": {
+      "it": "<p>L’8 dicembre 2026 si è svolta in Sicilia la prima edizione del <strong>Manila Asian Market South Italy U17 – Best of the South Italy</strong>, una manifestazione che ha riunito quattro squadre provenienti da Catania, Messina e Reggio Calabria.</p><p>A conquistare il titolo è stata la formazione di Catania, seguita da Reggio Calabria, mentre le due rappresentative di Messina FIL-ITALIA hanno concluso la competizione rispettivamente al terzo e al quarto posto.</p><p>Al di là dei risultati, il torneo ha rappresentato un’occasione di confronto, crescita e aggregazione per i giovani talenti del basket filippino nel Sud Italia. La partecipazione gratuita ha contribuito a rendere questa esperienza accessibile agli atleti.</p><h3>Classifica finale</h3><ol><li>Catania</li><li>Reggio Calabria</li><li>Messina FIL-ITALIA</li><li>Messina FIL-ITALIA</li></ol><h3>Mythical Five</h3><p>Marshall Ramirez, Drake Bungay, Marc Chester Cuya, Aldric Salagubang, Ethan Cariaga</p><h3>MVP: Ethan Cariaga</h3><p>Un ringraziamento speciale per aver contribuito alla realizzazione di un torneo completamente gratuito, offrendo ai giovani atleti un’importante opportunità di confronto e crescita sportiva.</p><p><strong>Steven Facun Cariaga e Hans Christian Ramirez</strong> — FIL-ITALIA ringrazia i propri coordinatori per l’impegno, la dedizione e il contributo allo sviluppo del movimento cestistico sul territorio.</p><p>Un sentito ringraziamento a tutti gli organizzatori, ai collaboratori, ai volontari, agli allenatori, alle famiglie e a tutte le persone che hanno contribuito alla riuscita dell’evento.</p><p>Iniziative come questa dimostrano quanto la collaborazione tra le comunità sia fondamentale per offrire nuove opportunità alle future generazioni del basket filippino in Italia.</p><p><a href=\"/manila-asian-market-south-italy-u17-2026.html\">Articolo completo e fotografie</a></p>",
+      "en": "<p>On December 8, 2026, Sicily hosted the inaugural <strong>Manila Asian Market South Italy U17 – Best of the South Italy</strong>, bringing together four teams from Catania, Messina and Reggio Calabria.</p><p>Catania claimed the championship, followed by Reggio Calabria, while the two Messina FIL-ITALIA teams finished third and fourth.</p><p>Beyond the results, the tournament gave young Filipino basketball talents in Southern Italy an opportunity to compete, develop and connect. Free participation helped make this experience accessible to the athletes.</p><h3>Final standings</h3><ol><li>Catania</li><li>Reggio Calabria</li><li>Messina FIL-ITALIA</li><li>Messina FIL-ITALIA</li></ol><h3>Mythical Five</h3><p>Marshall Ramirez, Drake Bungay, Marc Chester Cuya, Aldric Salagubang, Ethan Cariaga</p><h3>MVP: Ethan Cariaga</h3><p>Special thanks for helping make this tournament completely free, providing young athletes with an important opportunity to compete and grow.</p><p><strong>Steven Facun Cariaga and Hans Christian Ramirez</strong> — FIL-ITALIA thanks its coordinators for their commitment, dedication and contribution to the development of basketball in the local community.</p><p>Heartfelt thanks to all the organisers, collaborators, volunteers, coaches, families and everyone who contributed to the success of the event.</p><p>Initiatives like this show how important collaboration between communities is in creating new opportunities for future generations of Filipino basketball in Italy.</p><p><a href=\"/manila-asian-market-south-italy-u17-2026.html\">Full article and photographs</a></p>",
+      "ph": "<p>Noong Disyembre 8, 2026, ginanap sa Sicily ang unang edisyon ng <strong>Manila Asian Market South Italy U17 – Best of the South Italy</strong>, na nilahukan ng apat na koponan mula sa Catania, Messina at Reggio Calabria.</p><p>Nasungkit ng Catania ang kampeonato, sinundan ng Reggio Calabria, habang nagtapos sa ikatlo at ikaapat na puwesto ang dalawang koponan ng Messina FIL-ITALIA.</p><p>Higit pa sa mga resulta, nagbigay ang torneo ng pagkakataon sa mga batang talentong Pilipino sa basketball sa Timog Italya na makipagkompetensiya, umunlad at makibahagi sa komunidad. Nakatulong ang libreng pagsali upang maging abot-kaya ang karanasang ito para sa mga atleta.</p><h3>Panghuling ranggo</h3><ol><li>Catania</li><li>Reggio Calabria</li><li>Messina FIL-ITALIA</li><li>Messina FIL-ITALIA</li></ol><h3>Mythical Five</h3><p>Marshall Ramirez, Drake Bungay, Marc Chester Cuya, Aldric Salagubang, Ethan Cariaga</p><h3>MVP: Ethan Cariaga</h3><p>Espesyal na pasasalamat sa pagtulong upang maging ganap na libre ang torneo at mabigyan ang mga batang atleta ng mahalagang pagkakataong makipagkompetensiya at umunlad.</p><p><strong>Steven Facun Cariaga at Hans Christian Ramirez</strong> — Nagpapasalamat ang FIL-ITALIA sa mga coordinator nito para sa kanilang pagsisikap, dedikasyon at kontribusyon sa pagpapaunlad ng basketball sa lokal na komunidad.</p><p>Taos-pusong pasasalamat sa lahat ng organizer, katuwang, boluntaryo, coach, pamilya at sa lahat ng tumulong sa tagumpay ng event.</p><p>Ipinapakita ng mga ganitong inisyatiba ang kahalagahan ng pagtutulungan ng mga komunidad upang makalikha ng mga bagong pagkakataon para sa susunod na henerasyon ng basketball ng mga Pilipino sa Italya.</p><p><a href=\"/manila-asian-market-south-italy-u17-2026.html\">Buong artikulo at mga larawan</a></p>"
+    }
+  },
+  {
     "id": "roma-nextgen-2026",
     "title": {
       "it": "Roma U21: La Nuova Generazione è Già Qui",
