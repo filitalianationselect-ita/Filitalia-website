@@ -152,7 +152,7 @@ function generate(){
     const title = text(item.title) || "FIL-ITALIA News";
     const id = itemId("news", item, title);
     const url = `${SITE_URL}/generated/news/${encodeURIComponent(id)}/`;
-    const redirectUrl = `${SITE_URL}/news-item.html?id=${encodeURIComponent(id)}`;
+    const redirectUrl = id === "manila-asian-market-south-italy-u17-2026" ? `${SITE_URL}/manila-asian-market-south-italy-u17-2026.html` : `${SITE_URL}/news-item.html?id=${encodeURIComponent(id)}`;
 
     const content = pageTemplate({
       title: `${title} | FIL-ITALIA`,
