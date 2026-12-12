@@ -77,6 +77,22 @@ function updateMeta(title,image,description){
   if(descriptionMeta)descriptionMeta.content=description;
   if(standardDescription)standardDescription.content=description;
 }
+function tournamentGallery(id){
+  if(id!=="manila-asian-market-south-italy-u17-2026")return '';
+  const lang=language();
+  const t=(it,en,ph)=>lang==='en'?en:lang==='ph'?ph:it;
+  const photos=[
+    ['reggio-calabria.jpg','Reggio Calabria'],
+    ['messina-1.jpg','Messina FIL-ITALIA'],
+    ['messina-2.jpg','Messina FIL-ITALIA'],
+    ...[1,2,3,4,5].map(n=>['award-'+n+'.jpg',t('Premiazione Mythical Five','Mythical Five awards','Parangal sa Mythical Five')+' '+n]),
+    ['mvp.jpg','MVP: Ethan Cariaga'],
+    ['coordinators.jpg','Steven Facun Cariaga & Hans Christian Ramirez'],
+    ['manila-asian-market.jpg','Manila Asian Market Catania']
+  ];
+  const base='/images/manila-asian-market-south-italy-u17-2026/';
+  return '<section class="news-detail-content tournament-photo-section"><h3>'+escapeHtml(t('Fotografie del torneo','Tournament photographs','Mga larawan ng torneo'))+'</h3><div class="tournament-photo-grid">'+photos.map(function(photo){const src=base+photo[0];return '<figure><a href="'+escapeHtml(src)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+escapeHtml(src)+'" alt="'+escapeHtml(photo[1])+'"></a><figcaption>'+escapeHtml(photo[1])+'</figcaption></figure>';}).join('')+'</div></section>';
+}
 function render(){
   const container=document.getElementById('newsDetailContainer');
   if(!container)return;
@@ -108,13 +124,15 @@ function render(){
         <img src="'+escapeHtml(image)+'" alt="'+escapeHtml(title)+'" style="object-position:'+escapeHtml(item.imagePosition||'center center')+'" onerror="this.onerror=null;this.src=\'images/logo.png\'">\
       </div>\
       <div class="news-detail-content">'+(body||'<p>'+escapeHtml(excerpt)+'</p>')+'</div>\
+      '+tournamentGallery(id)+'\
       <div class="news-detail-actions"><button type="button" class="news-share-button" id="newsShareButton">'+escapeHtml(text.share)+'</button></div>\
     </article>';
   const share=document.getElementById('newsShareButton');
   if(share)share.onclick=function(){
-    const url=id==='manila-asian-market-south-italy-u17-2026'?new URL('/manila-asian-market-south-italy-u17-2026.html',location.origin).href:new URL('news-item.html?id='+encodeURIComponent(id),location.origin).href;
-    if(navigator.share){navigator.share({title:title,text:excerpt,url:url}).catch(function(){})}
-    else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){share.textContent=language()==='en'?'Link copied':language()==='ph'?'Nakopya ang link':'Link copiato'}).catch(function(){})}
+    const url=id==='manila-asian-market-south-italy-u17-2026'?new URL('/generated/news/manila-asian-market-south-italy-u17-2026/',location.origin).href:new URL('news-item.html?id='+encodeURIComponent(id),location.origin).href;
+    const copyLink=function(){const promptCopy=function(){window.prompt(language()==='en'?'Copy this link':language()==='ph'?'Kopyahin ang link':'Copia questo link',url);};if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){share.textContent=language()==='en'?'Link copied':language()==='ph'?'Nakopya ang link':'Link copiato'}).catch(promptCopy)}else{promptCopy()}};
+    if(navigator.share){navigator.share({title:title,text:excerpt,url:url}).catch(function(error){if(error.name!=='AbortError')copyLink()})}
+    else{copyLink()}
   };
 }
 

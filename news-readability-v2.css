@@ -200,3 +200,11 @@ body.fil-page-news-detail .news-share-button{
   body.fil-page-news-detail .news-detail-header h1{font-size:clamp(2rem,11vw,3.25rem)!important}
   body.fil-page-news-detail .news-detail-content{font-size:1rem!important;line-height:1.72!important}
 }
+
+/* Gallery within the standard FIL-ITALIA article card. */
+body.fil-page-news-detail .tournament-photo-section{margin-top:32px!important}
+body.fil-page-news-detail .tournament-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+body.fil-page-news-detail .tournament-photo-grid figure{margin:0;min-width:0}
+body.fil-page-news-detail .tournament-photo-grid img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#eef3f0;border-radius:12px}
+body.fil-page-news-detail .tournament-photo-grid figcaption{font-size:.82rem;line-height:1.45;margin:6px 0 0;color:#50675b;overflow-wrap:anywhere}
+@media(max-width:520px){body.fil-page-news-detail .tournament-photo-grid{grid-template-columns:1fr;gap:18px}}
