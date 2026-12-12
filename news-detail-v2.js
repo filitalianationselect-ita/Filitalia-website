@@ -112,7 +112,7 @@ function render(){
     </article>';
   const share=document.getElementById('newsShareButton');
   if(share)share.onclick=function(){
-    const url=new URL('news-item.html?id='+encodeURIComponent(id),location.origin).href;
+    const url=id==='manila-asian-market-south-italy-u17-2026'?new URL('/manila-asian-market-south-italy-u17-2026.html',location.origin).href:new URL('news-item.html?id='+encodeURIComponent(id),location.origin).href;
     if(navigator.share){navigator.share({title:title,text:excerpt,url:url}).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){share.textContent=language()==='en'?'Link copied':language()==='ph'?'Nakopya ang link':'Link copiato'}).catch(function(){})}
   };
