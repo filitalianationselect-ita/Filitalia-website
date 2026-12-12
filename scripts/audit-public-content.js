@@ -31,7 +31,7 @@ assertUniqueIds(events, 'eventsData');
 assertUniqueIds(news, 'newsData');
 
 const requiredTalentIds = [
-  'idcamp-milano-2026',
+  // Milan 2026 was cancelled and removed from the public event archive.
   'idcamp-firenze-2026',
   'idcamp-roma-2026',
   'idcamp-venezia-2026',
